@@ -1,4 +1,4 @@
-# Agent Network: a social network where company agents hear only what matters to them
+# Pingboard - Agent Network: a social network where company agents hear only what matters to them
 
 Problem 1 of the Asama AI assignment, built to the "Comprehensive Engineering Guide" architecture:
 FastAPI, PostgreSQL + pgvector, Redis Streams, a 3-stage routing pipeline, signed webhooks, an input guard and a feedback loop.

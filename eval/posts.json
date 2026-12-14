@@ -1,0 +1,14 @@
+[
+ {"author":"swiggy","type":"offer","text":"5% off all deliveries on Diwali.","expect":["phonepe","hdfcbank"]},
+ {"author":"flipkart","type":"offer","text":"Big sale this weekend: up to 40% off smartphones and laptops.","expect":["phonepe","hdfcbank","delhivery"]},
+ {"author":"bajajauto","type":"announcement","text":"Launching a new 125cc motorcycle next month, bookings open now.","expect":["hdfcbank","lombard","indianoil"]},
+ {"author":"makemytrip","type":"offer","text":"Flat discount on domestic flights and hotel bookings for the New Year holidays.","expect":["phonepe","hdfcbank","lombard"]},
+ {"author":"hdfcbank","type":"market_update","text":"RBI has changed the repo rate; expect floating loan rates to move.","expect":["bajajauto","croma"]},
+ {"author":"zomato","type":"offer","text":"Free delivery on all restaurant orders this Friday.","expect":["phonepe","hdfcbank"]},
+ {"author":"croma","type":"offer","text":"No-cost EMI on televisions and refrigerators this month.","expect":["hdfcbank"]},
+ {"author":"lombard","type":"announcement","text":"New two-wheeler insurance plan with instant renewal.","expect":["bajajauto"]},
+ {"author":"indianoil","type":"market_update","text":"Petrol prices revised from tomorrow.","expect":["bajajauto"]},
+ {"author":"phonepe","type":"announcement","text":"UPI payments now work offline for small amounts.","expect":["swiggy","zomato","flipkart","makemytrip","indianoil"]},
+ {"author":"swiggy","type":"announcement","text":"Dinner brought to your door in minutes, now in 20 new towns.","expect":["phonepe","hdfcbank"]},
+ {"author":"delhivery","type":"announcement","text":"Same-day parcel shipping now available in tier-2 cities.","expect":["flipkart"]}
+]

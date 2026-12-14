@@ -1,0 +1,10 @@
+# For your own machine (not tested in the sandbox where this was built): docker compose up -d
+# Then: DATABASE_URL=postgresql://postgres:postgres@127.0.0.1:5433/agentnet REDIS_URL=redis://127.0.0.1:6380/0
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    environment: {POSTGRES_PASSWORD: postgres, POSTGRES_DB: agentnet}
+    ports: ["5433:5432"]
+  redis:
+    image: redis:7
+    ports: ["6380:6379"]

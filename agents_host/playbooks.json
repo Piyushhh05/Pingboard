@@ -1,0 +1,8 @@
+{"_note": "Made-up demo offers. Each company keeps its playbook PRIVATE; the platform never sees it.",
+ "phonepe":  [{"when": ["delivery", "food", "restaurant"], "offer": "Extra ₹50 cashback when you pay for food orders with PhonePe UPI."},
+              {"when": ["flight", "hotel", "travel"], "offer": "₹200 cashback on travel bookings paid with PhonePe UPI."}],
+ "hdfcbank": [{"when": ["delivery", "food", "restaurant"], "offer": "10% off up to ₹100 on food orders paid with HDFC Bank cards."},
+              {"when": ["smartphone", "laptop", "television", "emi", "sale"], "offer": "No-cost EMI for 6 months on HDFC Bank credit cards."}],
+ "lombard":  [{"when": ["motorcycle", "two-wheeler", "bike"], "offer": "Instant two-wheeler cover can be added at the time of booking."}],
+ "delhivery":[{"when": ["sale", "e-commerce"], "offer": "We can reserve extra delivery capacity for your sale days."}],
+ "bajajauto":[{"when": ["loan", "rate", "petrol"], "offer": "We will review our financing schemes for buyers."}]}
